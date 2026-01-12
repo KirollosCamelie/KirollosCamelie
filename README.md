@@ -12,7 +12,7 @@ Game Developer focused on Unity and Unreal Engine, building gameplay systems, AI
 Unity • Unreal • C# • C++ • Gameplay Programming • AI • Blender • Git
 
 ## Contact
-- LinkedIn: (add your link)
+- LinkedIn: ( https://www.linkedin.com/in/kirollos-michel-w-f-camelie-246a1b20b/ )
 
 
 <!--
