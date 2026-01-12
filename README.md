@@ -4,7 +4,8 @@
 Game Developer focused on Unity and Unreal Engine, building gameplay systems, AI behaviors, and prototypes in C# and C++.
 
 ## Featured Projects
-- **Gnomeswell (Unity 2D)** — complete solo mobile game project (Unity + C#)
+- **[Gnomeswell (Unity 2D)](https://github.com/KirollosCamelie/gnomeswell-unity-2d)** — complete solo mobile game project (Unity + C#)
+  
 - **Maze AI (Unity 3D)** — coming soon
 
 ## Skills
